@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Mini Shop</h1>
+    <p class="subtitle">A practice store. No real payments.</p>
+  </header>
+
+  <main class="layout">
+    <section aria-label="Products">
+      <h2>Products</h2>
+      <div id="products" class="products"></div>
+    </section>
+
+    <aside aria-label="Shopping cart" class="cart">
+      <h2>Your Cart (<span id="cart-count">0</span>)</h2>
+      <div id="cart"></div>
+    </aside>
+  </main>
+
+  <dialog id="checkout-dialog"></dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
